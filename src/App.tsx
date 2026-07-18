@@ -33,9 +33,11 @@ const App: React.FC = () => {
     initialize()
   }, [initialize])
 
+  const basename = import.meta.env.DEV ? '/' : '/splendid-davinci'
+
   return (
     <QueryClientProvider client={queryClient}>
-      <BrowserRouter>
+      <BrowserRouter basename={basename}>
         <Routes>
           {/* Public Marketing Route */}
           <Route path="/" element={<LandingPage />} />
