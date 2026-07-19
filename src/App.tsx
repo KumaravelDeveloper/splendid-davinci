@@ -33,7 +33,7 @@ const App: React.FC = () => {
     initialize()
   }, [initialize])
 
-  const basename = import.meta.env.DEV ? '/' : '/splendid-davinci'
+  const basename = import.meta.env.DEV ? '/' : '/Finity.Ai'
 
   return (
     <QueryClientProvider client={queryClient}>
